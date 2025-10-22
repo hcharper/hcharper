@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Harrison Harper</h1>
-<h3 align="center">An aspiring Web 3 developer form the United States</h3>
+<h3 align="center">An aspiring Web 3 developer from the United States</h3>
 
 - 🌱 I’m currently learning **React Native and Node.js**
 
 - 👯 I’m looking to collaborate on **any Web 3 project**
 
-- 💬 Ask me about **blockchain**
+- 💬 Ask me about **Blockchain**
 
 - 📫 How to reach me **harrison.c.harper@gmail.com**
 
