@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Harrison Harper</h1>
-<h3 align="center">An aspiring Web 3 developer from the United States</h3>
+<h3 align="center">A Full-Stack / Web 3 developer from the United States</h3>
 
 - 🌱 I’m currently learning **Solidity, The Hedera Network, Node.js, and React**
 
