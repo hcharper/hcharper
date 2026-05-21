@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Harrison Harper</h1>
 <h3 align="center">A Full-Stack / Web 3 developer from the United States</h3>
 
-- 🌱 I’m currently learning **Solidity, EVM, Viem, and The Hedera Network**
+- 🌱 I’m currently learning **Solidity, EVM, Viem, and Hedera**
 
 - 👯 I’m looking to collaborate on **any Web 3 project**
 
