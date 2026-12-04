@@ -1,13 +1,11 @@
-<h1 align="center">Hi 👋, I'm Harrison Harper</h1>
-<h3 align="center">A Full-Stack / Web 3 developer from the United States</h3>
+<h1 align="center">Hi, I'm Harrison Harper</h1>
+<h3 align="center">A Full-Stack developer from the United States</h3>
 
-- 🌱 I’m currently learning **Solidity, EVM, Viem, and Hedera**
+- 🌱 I’m currently learning **Agentic Workflow orchestration, Three.js, and Hedera**
 
-- 👯 I’m looking to collaborate on **any Web 3 project**
+- 👯 I’m down to collaborate on **any project**
 
-- 💬 Ask me about **Blockchain**
-
-- 📫 How to reach me **harrison.c.harper@gmail.com**
+- 📫 How to reach me **harrison@harperwebservices.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
